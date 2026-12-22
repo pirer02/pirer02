@@ -1,21 +1,23 @@
-# ¡Hola! Soy Pablo 👋
+# Pablo Gómez Merino
 
-Soy un Desarrollador de Aplicaciones Multiplataforma (DAM) radicado en España, apasionado por crear soluciones eficientes y automatizadas.
+Hago apps. Casi todas para Android, y con Kotlin Multiplatform también para iPhone, PC y web. Soy técnico superior en Desarrollo de Aplicaciones Multiplataforma (DAM) y vivo en España.
 
-### 🛠️ Mi Stack Tecnológico
-* **Desarrollo Multiplataforma y Móvil:** Kotlin Multiplatform (CMP), Java, Android, iOS.
-* **Automatización:** Python, desarrollo de procesos RPA.
-* **Infraestructura:** Docker, Ubuntu Server, Firebase.
+Me gusta encargarme de todo: el diseño, la app, el backend y el servidor donde corre, que lo monto yo con Docker y Caddy. Lo que más uso es Kotlin con Compose Multiplatform, Java, Firebase y Python. Alguna vez he tirado de RPA para automatizar tareas.
 
-### 🚀 ¿En qué estoy trabajando?
-Actualmente estoy centrando mis esfuerzos en **MangaVerse** y **Unmask**, un ecosistema de aplicaciones multiplataforma (Android, iOS y escritorio) construido con Compose Multiplatform.
+## Ahora mismo
 
-### 📂 Proyectos
-* [**MangaVerse**](https://github.com/pirer02/MangaVerse): lector y gestor de manga con una sola base de código para Android, iPhone, PC y web. *(Proyecto privado; el repositorio es solo una muestra.)*
-* [**Unmask**](https://github.com/pirer02/Unmask): juego online multijugador de deducción social, con listas personalizadas. Kotlin, Compose Multiplatform y Firebase.
-* [**Trainly**](https://github.com/pirer02/Trainly): app Android para planificar y seguir entrenamientos (TFG). Java y Firebase.
-* [**LaTrabajadera**](https://github.com/pirer02/LaTrabajadera): app Android para organizar la posición de los costaleros bajo los pasos de Semana Santa. Java y Firebase.
+Estoy terminando La Trabajadera, una app para cuadrillas de costaleros: coloca a cada uno bajo el paso según su altura, pasa lista en los ensayos y organiza los relevos. La estoy preparando para subirla a Google Play.
 
-### 📫 Conecta conmigo
-* LinkedIn: https://www.linkedin.com/in/pablo-g%C3%B3mez-merino-01aa82349
-* Email: pgomezm2002@gmail.com
+## Proyectos
+
+- [MangaVerse](https://github.com/pirer02/MangaVerse): mi lector de manga. Una sola base de código para Android, iPhone, PC y web. El código es privado; este repositorio es solo para enseñarlo.
+- [Unmask](https://github.com/pirer02/Unmask): un juego de impostor para jugar online con los amigos. Puedes crear tus propias listas de palabras o bajarte las de otros.
+- [Trainly](https://github.com/pirer02/Trainly): mi TFG. Sirve para planificar los entrenamientos del gimnasio y seguirlos en un calendario.
+- [La Trabajadera](https://github.com/pirer02/LaTrabajadera): la de los costaleros. Java y Firebase.
+- Pirerfy: mi app de música para Android, iPhone y PC, con la que me traigo las listas de Spotify. No tiene repositorio público.
+
+## Contacto
+
+- Web: https://pirerapps.duckdns.org
+- LinkedIn: [Pablo Gómez Merino](https://www.linkedin.com/in/pablo-g%C3%B3mez-merino-01aa82349)
+- Correo: pgomezm2002@gmail.com
