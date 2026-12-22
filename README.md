@@ -6,14 +6,14 @@ Me gusta encargarme de todo: el diseño, la app, el backend y el servidor donde 
 
 ## Ahora mismo
 
-Estoy terminando La Trabajadera, una app para cuadrillas de costaleros: coloca a cada uno bajo el paso según su altura, pasa lista en los ensayos y organiza los relevos. La estoy preparando para subirla a Google Play.
+Estoy perfeccionando mis aplicaciones para poder publicarlas.
 
 ## Proyectos
 
 - [MangaVerse](https://github.com/pirer02/MangaVerse): mi lector de manga. Una sola base de código para Android, iPhone, PC y web. El código es privado; este repositorio es solo para enseñarlo.
 - [Unmask](https://github.com/pirer02/Unmask): un juego de impostor para jugar online con los amigos. Puedes crear tus propias listas de palabras o bajarte las de otros.
 - [Trainly](https://github.com/pirer02/Trainly): mi TFG. Sirve para planificar los entrenamientos del gimnasio y seguirlos en un calendario.
-- [La Trabajadera](https://github.com/pirer02/LaTrabajadera): la de los costaleros. Java y Firebase.
+- [La Trabajadera](https://github.com/pirer02/LaTrabajadera): para cuadrillas de costaleros. Coloca a cada uno bajo el paso según su altura, pasa lista en los ensayos y organiza los relevos. Java y Firebase.
 - Pirerfy: mi app de música para Android, iPhone y PC, con la que me traigo las listas de Spotify. No tiene repositorio público.
 
 ## Contacto
